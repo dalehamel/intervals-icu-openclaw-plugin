@@ -1,0 +1,13 @@
+{
+  "name": "openclaw-intervals-icu",
+  "version": "0.1.0",
+  "description": "Direct Intervals.icu REST integration for OpenClaw",
+  "main": "src/index.js",
+  "type": "module",
+  "openclaw": {
+    "extensions": ["./src/index.js"]
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

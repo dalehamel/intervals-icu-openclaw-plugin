@@ -1,0 +1,23 @@
+{
+  "id": "intervals-icu",
+  "name": "Intervals ICU",
+  "version": "0.1.0",
+  "description": "Direct Intervals.icu OpenAPI integration (no MCP bridge)",
+  "author": "computer",
+  "license": "MIT",
+  "openclaw": {
+    "minVersion": "2026.1.0"
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "enabled": { "type": "boolean", "default": true },
+      "baseUrl": { "type": "string", "default": "https://intervals.icu" },
+      "credentialsFile": { "type": "string", "default": "/home/node/.opencode/intervals-icu.env" },
+      "apiKeyEnv": { "type": "string", "default": "INTERVALS_ICU_API_KEY" },
+      "athleteIdEnv": { "type": "string", "default": "INTERVALS_ICU_ATHLETE_ID" },
+      "timeoutMs": { "type": "integer", "default": 30000 }
+    }
+  }
+}
